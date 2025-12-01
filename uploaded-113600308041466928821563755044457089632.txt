@@ -1,0 +1,8 @@
+<par2>— Figure B.1 and Table B.1 for a male Luer slip connector (L1),</par2>
+<par3>— Figure B.2 and Table B.2 for a female Luer slip connector (L1),</par3>
+<par4>— Figure B.3 and Table B.3 for a male Luer lock connector (L2), with fixed collar,</par4>
+<par5>— Figure B.4 and Table B.4 for a male Luer lock connector (L2), with floating or rotatable collar,</par5>
+<par6>— Figure B.5 and Table B.5 for a female Luer lock connector (L2),</par6>
+<par7>— Figure B.6 and Table B.6 for a female Luer lock connector (L2), with lugs at right angle to axis,</par7>
+<par8>— Figure B.7 and Table B.7 for a female Luer lock connector (L2), with lugs at right angle to axis,</par8>
+<par9>— Figure B.8 and Table B.8 for a female Luer lock connector (L2), with lugs at right angle to axis,</par9>

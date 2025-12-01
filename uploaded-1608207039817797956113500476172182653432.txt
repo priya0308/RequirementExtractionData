@@ -1,0 +1,10 @@
+NOTE Such as ASTM F640 or DIN 13273-7.
+NOTE French size (FG, Fr, CH) is a nominal dimensional identification of the outer size of drainage catheters; NOTE This document does not specify tolerances on the effective length.
+NOTE The funnel is a connecting part, but does not comply with the requirements of ISO 80369-1.
+NOTE Such as ASTM F2052, ASTM F2213, ASTM F2182, and ASTM F2119.
+NOTE See applicable parts of ISO 17665, ISO 11135 and ISO 11137 (all parts) for appropriate methods of sterilization.
+NOTE A kink stability test method is shown in Annex A.
+NOTE A test method for retention strength is shown in Annex H.
+NOTE Appropriate test methods can be ASTM F1842-09 or ASTM F2252-13.
+NOTE The primary packaging is often transparent. Therefore, for the purposes of this subclause, the combination of marking of the device which is visible through the package and the primary packaging itself are to be considered.
+NOTE This can be the “use until date” as defined in EN 1041.
