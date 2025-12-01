@@ -169,7 +169,7 @@ export default function Extractor() {
   const fileBaseName = file ? file.name.replace(/\.pdf$/i, "") : "";
 
   return (
-    <Box sx={{ p: 4, maxWidth: "1100px", margin: "0 auto" }}>
+    <Box sx={{ p: 4, maxWidth: "2100px", margin: "0 auto" }}>
       <Paper elevation={3} sx={{ p: 4, borderRadius: 4 }}>
         <Typography variant="h4" fontWeight="bold" gutterBottom color="primary">
           Requirements Extraction Tool
@@ -293,7 +293,6 @@ export default function Extractor() {
                       <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Sr. No.</b></TableCell>
                       <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Requirement ID</b></TableCell>
                       <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Context Heading</b></TableCell>
-                      <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Keyword</b></TableCell>
                       <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Requirement Text</b></TableCell>
                       <TableCell align="center" sx={{ border: "1px solid #ccc" }}><b>Action</b></TableCell>
                     </TableRow>
@@ -306,7 +305,6 @@ export default function Extractor() {
                           <TableCell align="center" sx={{ border: "1px solid #ccc" }}>{globalIndex + 1}</TableCell>
                           <TableCell align="center" sx={{ border: "1px solid #ccc" }}>{row.requirementId}</TableCell>
                           <TableCell align="center" sx={{ border: "1px solid #ccc" }}>{row.contextHeading || '-'}</TableCell>
-                          <TableCell align="center" sx={{ border: "1px solid #ccc" }}>{row.keyword}</TableCell>
                           <TableCell align="center" sx={{ border: "1px solid #ccc" }}>{row.requirementText}</TableCell>
                           <TableCell align="center" sx={{ border: "1px solid #ccc" }}>
                             <Box display="flex" justifyContent="center" gap={1}>
