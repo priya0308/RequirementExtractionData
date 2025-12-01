@@ -1,0 +1,59 @@
+.ext-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fb;
+  padding: 24px;
+}
+
+.ext-card {
+  width: 100%;
+  max-width: 720px;
+  background: #fff;
+  border: 1px solid #e6e9ef;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.06);
+  padding: 24px;
+}
+
+.ext-title { margin: 0 0 6px 0; font-size: 20px; font-weight: 700; color: #0f172a; }
+.ext-sub { margin: 0 0 16px 0; font-size: 13px; color: #6b7280; }
+
+.ext-drop {
+  border: 2px dashed #cfd5e1;
+  border-radius: 10px;
+  background: #fafbff;
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  padding: 28px;
+  cursor: pointer;
+  transition: border-color .2s, background .2s, box-shadow .2s;
+}
+.ext-drop--over { border-color: #2563eb; background: #f0f6ff; box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
+.ext-upload-icon { font-size: 28px; color: #2563eb; }
+.ext-drop-text { font-size: 14px; color: #0f172a; }
+.ext-hint { font-size: 12px; color: #6b7280; }
+
+.ext-btn {
+  margin-top: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+}
+
+.ext-file { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.ext-file-name { font-size: 14px; color: #0f172a; }
+.ext-link { background: none; border: none; color: #2563eb; cursor: pointer; font-size: 13px; }
+.ext-error { margin-top: 8px; color: #d33; font-size: 13px; }
+
+.ext-actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.ext-primary {
+  background: #2563eb; color: #fff; border: none; border-radius: 10px;
+  padding: 10px 14px; cursor: pointer; font-weight: 600;
+}
+
+
